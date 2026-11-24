@@ -1,31 +1,27 @@
 # AI Engineer Learning Resource
 
-A concise, high-yield, one-course-per-topic roadmap for building modern agentic AI systems.
+A personal learning path towards building and running production AI systems
+on Azure, Kubernetes and Databricks.
 
-## Curated Learning Roadmap (One Course per Topic)
+## Learning Order
 
-### 1) AI Agents: LangChain & LangGraph
-- **Course:** [AI Agents in LangGraph (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)
-- **Covers:** Graph-based agent design, cyclical state, tool-calling, multi-agent workflows, and human-in-the-loop patterns.
-- **Why this one:** Built by core LangChain/LangGraph maintainers, with production-ready agent patterns (not just demo prompt loops).
+| # | Path | Focus | Why here |
+|---|------|-------|----------|
+| 1 | [Cloud](cloud.md) | Azure fundamentals and administration (+ optional AWS) | Identity, networking and storage underpin everything else |
+| 2 | [Kubernetes](kubernetes.md) | Containers, deployments, cluster administration | How applications and models are packaged and run |
+| 3 | [Databricks](databricks.md) | Platform, data engineering, governance, GenAI and agents | Its Azure modules build on step 1 |
+| 4 | [AI](ai.md) | _To be added_ | |
 
-### 2) Databricks: Generative AI Engineering
-- **Course path:** [Databricks Academy](https://www.databricks.com/learn/training/home) (Generative AI Engineer learning content)
-- **Optional cert track:** [Databricks Certified Generative AI Engineer Associate](https://www.databricks.com/learn/certification/generative-ai-engineer-associate)
-- **Covers:** Mosaic AI, Vector Search, MLflow, Unity Catalog governance, and LLM deployment on Databricks.
-- **Why this one:** Teaches the enterprise-grade data/AI platform patterns used to securely operationalize AI applications.
+Steps 2 and 3 are independent and can run in parallel. Finish the Azure
+sections of step 1 before Databricks section 3.
 
-### 3) Cloud (Azure): Security + Identity + Networking Focus
-- **Modules:** [AZ-104 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/) and [AZ-305 on Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/)
-- **Covers:** Entra ID, VNets, Private Endpoints, Key Vault, and RBAC.
-- **Why this one:** Focused official modules help you learn exactly what is needed to deploy and secure AI/data workloads without over-investing in broad cloud survey content.
+## How to Use
 
-### 4) Kubernetes & Containerisation
-- **Course options:** [Kubernetes for Beginners (KodeKloud)](https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners-hands-on/) or [CKAD course path (KodeKloud)](https://kodekloud.com/learning-path/certified-kubernetes-application-developer/)
-- **Covers:** Docker basics, Pods, Deployments, Services, ConfigMaps, and operating containerized apps.
-- **Why this one:** Hands-on labs in each lesson accelerate practical deployment skills for microservices and model-serving runtimes.
-
-## Suggested Execution Order
-1. Start with **AI Agents** to quickly build tangible systems.
-2. Move to **Databricks** to scale data + AI components correctly.
-3. Use **Azure** and **Kubernetes** in parallel as practical references for deployment, security, and containerization.
+- Work through each file top to bottom and tick `[x]` when a course is done.
+- Do the exercises and labs, even when you skim the theory.
+- Skip material you already know or that an earlier course already covered.
+- Prefer official, self-paced resources; look for extra videos only for
+  concepts that stay unclear.
+- Certifications are optional and never a prerequisite for continuing.
+- Plan with the provider's listed durations, plus extra time for labs and
+  revision.
